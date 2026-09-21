@@ -8,6 +8,8 @@ from app.config import get_settings
 from app.db import engine, init_db
 from app.routers import ai, auth, orders, products, webhooks
 
+import utils.transport
+import utils.session
 settings = get_settings()
 
 
